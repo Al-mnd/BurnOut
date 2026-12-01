@@ -1,5 +1,26 @@
+package burnout.main;
+
+import burnout.features.Summary;
+import burnout.features.User;
+import burnout.features.FileManager;
+import burnout.features.FinanceManager;
+import burnout.features.ScheduleManager;
+import burnout.features.TaskManager;
+import burnout.features.InputHelper;
+
 // The start of our system
 public class BurnOut {
+    // Deletes the profile, all records, and the data file.
+    private static void deleteEverything(User user, ScheduleManager scheduleManager, TaskManager taskManager,
+                                         FinanceManager financeManager, FileManager fileManager) {
+        user.clear();
+        scheduleManager.getSchedules().clear();
+        taskManager.getTasks().clear();
+        financeManager.getIncomeRecords().clear();
+        financeManager.getExpenseRecords().clear();
+        fileManager.deleteFile();
+    }
+
     public static void main(String[] args) {
         User user = new User();
         ScheduleManager scheduleManager = new ScheduleManager();
@@ -49,6 +70,18 @@ public class BurnOut {
                     if (InputHelper.readYesNo("Update profile? [Y/N]: ")) {
                         user.updateProfile();
                         System.out.println("Profile updated!");
+                    }
+                    if (InputHelper.readYesNo("Delete profile and ALL saved data? [Y/N]: ")) {
+                        String typed = InputHelper.readText("Type DELETE to confirm: ");
+                        if (typed.equals("DELETE")) {
+                            deleteEverything(user, scheduleManager, taskManager, financeManager, fileManager);
+                            System.out.println("\nProfile deleted. All records were removed.");
+                            System.out.println("Set up a new profile to continue.\n");
+                            user.updateProfile();
+                            System.out.println("\nProfile Saved! Welcome " + user.getName() + "!");
+                        } else {
+                            System.out.println("Nothing was deleted.");
+                        }
                     }
                     break;
             }

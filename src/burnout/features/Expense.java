@@ -1,3 +1,5 @@
+package burnout.features;
+
 // One expense record.
 public class Expense {
     private String description;

@@ -1,3 +1,5 @@
+package burnout.features;
+
 // A work shift schedule.
 public class WorkSchedule extends Schedule {
 

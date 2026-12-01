@@ -1,7 +1,8 @@
+package burnout.features;
+
 import java.time.DateTimeException;
 import java.time.LocalDate;
 import java.time.LocalTime;
-import java.time.format.DateTimeParseException;
 import java.util.Scanner;
 
 // Handles all the input made by the user.
@@ -77,15 +78,15 @@ public class InputHelper {
     }
 
     // Reads a time in 24 hour format. Also accepts 9:5 and fixes it to 09:05.
+    // It also accepts 12-hour times with AM/PM (9:00 AM, 9pm). The result is always saved as 24-hour HH:MM.
     public static String readTime(String prompt) {
         while (true) {
             System.out.print(prompt);
-            try {
-                LocalTime time = LocalTime.parse(scanner.nextLine().trim());
-                return time.toString();
-            } catch (DateTimeParseException e) {
-                System.out.println("Invalid time! Use the format HH:MM (example: 09:00).");
+            LocalTime time = TimeUtil.parse(scanner.nextLine());
+            if (time != null) {
+                return TimeUtil.toStored(time);
             }
+            System.out.println("Invalid time! Use the format H:MM AM/PM (example: 9:00 AM or 2:30 PM).");
         }
     }
 

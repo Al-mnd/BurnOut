@@ -1,3 +1,6 @@
+package burnout.features;
+
+
 // This stores our users information and profile.
 public class User {
     private String name;
@@ -21,6 +24,14 @@ public class User {
     public void setProgram(String program) { this.program = program; }
     public void setSchool(String school) { this.school = school; }
     public void setWorkplace(String workplace) { this.workplace = workplace; }
+
+    // Clears all personal information (used when the profile is deleted).
+    public void clear() {
+        name = "";
+        program = "";
+        school = "";
+        workplace = "";
+    }
 
     public boolean hasProfile() {
         return !name.isEmpty();

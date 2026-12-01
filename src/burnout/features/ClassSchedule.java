@@ -1,3 +1,5 @@
+package burnout.features;
+
 // Class schedule of a student.
 public class ClassSchedule extends Schedule {
 

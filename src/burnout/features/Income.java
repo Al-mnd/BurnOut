@@ -1,3 +1,5 @@
+package burnout.features;
+
 // Records the income of the user
 public class Income {
     private String description;

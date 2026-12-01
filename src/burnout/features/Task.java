@@ -1,3 +1,5 @@
+package burnout.features;
+
 // Represents one academic or work-related task.
 public class Task {
     private String taskName;
@@ -43,6 +45,11 @@ public class Task {
 
     public void markCompleted() {
         status = "Completed";
+    }
+
+    // Changes a completed task back to Pending (for example, if it was marked by mistake).
+    public void markPending() {
+        status = "Pending";
     }
 
     public void setPriority(String priority) {

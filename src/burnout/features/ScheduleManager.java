@@ -1,4 +1,7 @@
+package burnout.features;
+
 import java.util.ArrayList;
+import java.util.Collections;
 
 // Shows the list of menu where student can modify their schedule.
 public class ScheduleManager {
@@ -32,7 +35,7 @@ public class ScheduleManager {
         int type = InputHelper.readInt("Schedule type (1 = Class, 2 = Work): ", 1, 2);
         String title = InputHelper.readText("Title: ");
         String date = InputHelper.readDate("Date (YYYY-MM-DD): ");
-        String start = InputHelper.readTime("Start time (HH:MM): ");
+        String start = InputHelper.readTime("Start time (example: 9:00 AM): ");
         String end = readEndTime(start);
 
         Schedule newSchedule;
@@ -54,6 +57,7 @@ public class ScheduleManager {
 
         if (save) {
             schedules.add(newSchedule);
+            Collections.sort(schedules, Schedule.BY_DATE_TIME);
             System.out.println("Schedule Saved!");
         } else {
             System.out.println("Schedule not saved.");
@@ -87,7 +91,7 @@ public class ScheduleManager {
 
         String title = InputHelper.readText("New title: ");
         String date = InputHelper.readDate("New date (YYYY-MM-DD): ");
-        String start = InputHelper.readTime("New start time (HH:MM): ");
+        String start = InputHelper.readTime("New start time (example: 9:00 AM): ");
         String end = readEndTime(start);
         s.updateSchedule(title, date, start, end);
 
@@ -101,6 +105,7 @@ public class ScheduleManager {
                 return;
             }
         }
+        Collections.sort(schedules, Schedule.BY_DATE_TIME);
         System.out.println("Schedule updated!");
     }
 
@@ -129,7 +134,7 @@ public class ScheduleManager {
     // the code will keep asking if the end time is earlier than the start time
     private String readEndTime(String start) {
         while (true) {
-            String end = InputHelper.readTime("End time (HH:MM): ");
+            String end = InputHelper.readTime("End time (example: 10:30 AM): ");
             if (end.compareTo(start) > 0) {
                 return end;
             }
