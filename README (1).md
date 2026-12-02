@@ -112,7 +112,7 @@ Click a feature to expand it.
 4. **Start fresh:** open Profile and press **Delete My Profile**. This deletes `burnout_data.txt` for you.
 
 ## OOP Concepts
-## OOP Concepts
+
 <details>
 <summary><b>Abstraction</b></summary>
 
@@ -143,7 +143,7 @@ Click a feature to expand it.
 - Fields such as a schedule's title, date, and times are `private`, and are read and changed through getters and setters (for example `getTitle()` and `setTitle()`).
 
 </details>
-## Meet the Team
+## OOP Concepts
 
 We are the developers behind BurnOut.
 
