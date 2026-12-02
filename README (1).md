@@ -1,210 +1,273 @@
-# BurnOut
+<h1 align="center">BurnOut</h1>
 
-> A Java-based system that helps working students manage their academic
-> schedules, work schedules, tasks, and finances in one place.
+<p align="center">
+  A Java desktop app that helps working students manage their <b>schedules</b>, <b>tasks</b>, and <b>money</b> in one place.
+</p>
 
-------------------------------------------------------------------------
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-8%2B-ED8B00?logo=openjdk&logoColor=white" alt="Java 8 or newer">
+  <img src="https://img.shields.io/badge/GUI-Java%20Swing-blue" alt="Java Swing GUI">
+  <img src="https://img.shields.io/badge/Storage-Text%20File-lightgrey" alt="Text file storage">
+  <img src="https://img.shields.io/badge/Libraries-None-brightgreen" alt="No external libraries">
+</p>
 
-## About the Project
+## Table of Contents
 
-Working students often need to balance classes, work hours, deadlines,
-and personal expenses. Keeping these responsibilities in separate places
-can make it difficult to track tasks, avoid schedule conflicts, and
-monitor spending.
+- [About](#about)
+- [Features](#features)
+- [Getting Started](#getting-started)
+- [How to Use](#how-to-use)
+- [Technologies Used](#technologies-used)
+- [OOP Concepts](#oop-concepts)
+- [Project Structure](#project-structure)
+- [Known Limitations](#known-limitations)
+- [Possible Next Steps](#possible-next-steps)
+- [Meet the Team](#meet-the-team)
 
-**BurnOut** brings these responsibilities together in one Java-based
-system. Users can manage schedules and tasks, record income and
-expenses, and review their remaining balance. The system uses text-file
-handling so records can be saved and retrieved after the program is
-closed.
+## About
+
+Working students have to juggle classes, work shifts, deadlines, and spending. Keeping these in separate places makes it easy to miss a deadline, double-book your time, or lose track of your money.
+
+**BurnOut** brings them together. You can:
+
+- Plan your class and work schedules and see when they overlap
+- Track tasks and deadlines
+- Record your income and expenses and see your remaining balance
+- View weekly or monthly summaries
+- Close the app and come back later. Your records are saved automatically.
+
+**Who is it for?** Working students, and students who balance school with other responsibilities.
 
 ## Features
 
-```{=html}
-<details>
-```
-```{=html}
-<summary>
-```
-`<strong>`{=html}Schedule and Conflict Manager`</strong>`{=html}
-```{=html}
-</summary>
-```
--   Add, view, update, and delete schedules.
-    -   Manage class and work schedules.
-    -   Detect overlapping schedules.
+Click a feature to expand it.
 
-```{=html}
+<details open>
+<summary><b>Start Page</b></summary>
+
+- A welcome screen shown every time the program opens
+- New users create their profile here. Returning users are welcomed back and press **Continue**.
+- The **Start Page** button at the bottom of the sidebar takes you back at any time
+
 </details>
-```
-```{=html}
+
 <details>
-```
-```{=html}
-<summary>
-```
-`<strong>`{=html}Task and Deadline Manager`</strong>`{=html}
-```{=html}
-</summary>
-```
--   Add, view, search, update, and delete tasks.
-    -   Set task priorities.
-    -   Track deadlines and completion status.
-    -   Mark tasks as completed.
+<summary><b>Schedule and Conflict Manager</b></summary>
 
-```{=html}
+- Add, view, update, and delete schedules
+- Manage class and work schedules
+- Times are chosen and shown in 12-hour format (for example 8:00 AM, 2:30 PM)
+- Schedules are kept in date and time order, with the length of each one shown
+- Search by title and filter by class, work, or conflicts only
+- Detects overlapping schedules
+
 </details>
-```
-```{=html}
+
 <details>
-```
-```{=html}
-<summary>
-```
-`<strong>`{=html}Income and Expense Manager`</strong>`{=html}
-```{=html}
-</summary>
-```
--   Record salary and other sources of income.
-    -   Add and categorize daily expenses.
-    -   View income and expense records.
-    -   Calculate the remaining balance.
+<summary><b>Task and Deadline Manager</b></summary>
 
-```{=html}
+- Add, view, search, update, and delete tasks
+- Set task priorities
+- Track deadlines and completion status
+- Mark tasks as completed, or back to pending if it was a mistake
+- Filter by pending, completed, high priority, or overdue
+
 </details>
-```
-```{=html}
+
 <details>
-```
-```{=html}
-<summary>
-```
-`<strong>`{=html}Weekly and Monthly Summary`</strong>`{=html}
-```{=html}
-</summary>
-```
--   View completed and pending tasks.
-    -   Review class and work schedules.
-    -   Check total income and expenses.
-    -   View the remaining financial balance.
+<summary><b>Income and Expense Manager</b></summary>
 
-```{=html}
+- Record salary and other sources of income
+- Add and categorize daily expenses
+- Choose the date of each record (it starts as today)
+- View income and expense records
+- Delete a wrong income or expense record
+- See your remaining balance
+
 </details>
-```
-```{=html}
+
 <details>
-```
-```{=html}
-<summary>
-```
-`<strong>`{=html}User Profile`</strong>`{=html}
-```{=html}
-</summary>
-```
--   Enter and update personal information.
-    -   Store the user's name, program, school, and workplace.
+<summary><b>Weekly / Monthly Summary</b></summary>
 
-```{=html}
+- View completed and pending tasks
+- Review class and work schedules
+- Check total income and expenses
+- View the remaining balance
+
 </details>
-```
-## Technologies Used
 
-  -----------------------------------------------------------------------
-  Technology                          Purpose
-  ----------------------------------- -----------------------------------
-  Java                                Main programming language
+<details>
+<summary><b>User Profile</b></summary>
 
-  Object-Oriented Programming (OOP)   Organizes the system using classes
-                                      and objects
+- Enter and update your name, program, school, and workplace
+- Delete your profile. This removes the profile and **all** saved records after you type `DELETE` to confirm.
 
-  Text File Handling                  Saves and retrieves user records
-
-  Git and GitHub                      Version control and project
-                                      collaboration
-  -----------------------------------------------------------------------
+</details>
 
 ## Getting Started
 
-### Requirements
+**You need:** Java JDK 8 or newer. Check with `java -version` and `javac -version`. No other libraries are needed.
 
--   Java Development Kit (JDK)
--   A Java-compatible IDE or editor
+**1. Get the code**
 
-### Running the Program
+```bash
+git clone https://github.com/<your-username>/<your-repo>.git
+cd <your-repo>
+```
 
-The project information provided does not specify the main class or
-exact build/run command.
+**2. Run it**
 
-1.  Clone or download this repository.
-2.  Open the project in your preferred Java IDE.
-3.  Locate the application's main class.
-4.  Run the main class to start the program.
+Open a terminal inside the `BurnOut` folder, then:
 
-> **Note:** Add the exact main class name and command-line instructions
-> here once they are confirmed in the project source code.
+| System | Command |
+|--------|---------|
+| Windows | Double-click `scripts\run.bat`, or type `scripts\run.bat` |
+| macOS / Linux | `sh scripts/run.sh` |
 
-## Project Objectives
+The script compiles the code and opens the app.
 
--   Organize class and work schedules.
--   Identify conflicts between school and work schedules.
--   Create, update, delete, and monitor tasks.
--   Track academic and work-related deadlines.
--   Record salary and other income.
--   Record and categorize daily expenses.
--   Calculate the remaining balance based on income and expenses.
--   Generate weekly or monthly summaries.
--   Save and retrieve records using text files.
+<details>
+<summary><b>Run it manually instead</b></summary>
 
-## Target Users
+**macOS / Linux**
 
--   **Working students** who need to balance school, work, tasks, and
-    finances.
--   **Students with multiple responsibilities** who want to organize
-    academic activities and personal finances in one system.
+```bash
+mkdir -p out
+javac -d out $(find src -name "*.java")
+java -cp out burnout.app.BurnOutApp
+```
 
-## Project Details
+**Windows**
 
-  -----------------------------------------------------------------------
-  Item                                Description
-  ----------------------------------- -----------------------------------
-  Project name                        BurnOut
+```bat
+mkdir out
+dir /s /b src\*.java > sources.txt
+javac -d out @sources.txt
+java -cp out burnout.app.BurnOutApp
+```
 
-  Language                            Java
+</details>
 
-  Application type                    Schedule, task, and finance
-                                      management system
+<details>
+<summary><b>Console version</b></summary>
 
-  Data storage                        Text files
+BurnOut also has the original text-based version. After compiling as shown above, run:
 
-  Intended users                      Working students and students with
-                                      multiple responsibilities
-  -----------------------------------------------------------------------
+```bash
+java -cp out burnout.app.BurnOut
+```
 
-## Team Members and Contributors
+Both versions use the same data file (`burnout_data.txt`), so records created in one appear in the other. In the console version you can type times like `9:00 AM`, `2:30pm`, or `14:30`.
 
-Add the team members' names and their roles here.
+</details>
+
+## How to Use
+
+1. **First run:** the start page asks you to create your profile (name, program, school, workplace).
+2. **Use the sidebar** to open Schedules, Tasks, Finance, Summary, or Profile.
+3. **Your work is saved automatically** after every action and when you close the window.
+4. **Start fresh:** open Profile and press **Delete My Profile**. This deletes `burnout_data.txt` for you.
+
+> Times are shown as AM/PM but saved in 24-hour form (`HH:MM`) in `burnout_data.txt`.
+
+## Technologies Used
+
+| Technology | Purpose |
+|------------|---------|
+| Java | Main programming language |
+| Java Swing | Graphical user interface |
+| Object-Oriented Programming | Organizes the system into classes and objects |
+| Text file handling | Saves and loads user records (`burnout_data.txt`) |
+| Git and GitHub | Version control and teamwork |
+
+## OOP Concepts
+
+<details>
+<summary><b>Abstraction</b></summary>
+
+- `Schedule` is an abstract class. You cannot create a plain `Schedule`, only a class or work schedule. It declares the abstract method `getType()`.
+- `Page` is an abstract base class for every screen in the GUI.
+- `AppContext` is an interface that lists what each screen may ask of the main window (save, update user info, delete profile, show start page). `MainPanel` implements it.
+
+</details>
+
+<details>
+<summary><b>Inheritance</b></summary>
+
+- `ClassSchedule` and `WorkSchedule` extend `Schedule`.
+- `SchedulePage`, `TaskPage`, `FinancePage`, and `SummaryPage` extend `Page`.
+
+</details>
+
+<details>
+<summary><b>Polymorphism</b></summary>
+
+- `ClassSchedule` and `WorkSchedule` each override `getType()` and `displaySchedule()`, so the same call behaves differently for each kind of schedule.
+
+</details>
+
+<details>
+<summary><b>Encapsulation</b></summary>
+
+- Fields such as a schedule's title, date, and times are `private`, and are read and changed through getters and setters (for example `getTitle()` and `setTitle()`).
+
+</details>
+
+## Project Structure
+
+```
+BurnOut/
+├── src/burnout/
+│   ├── app/       BurnOutApp (GUI entry point), BurnOut (console entry point)
+│   ├── model/     Schedule, ClassSchedule, WorkSchedule, Task, Income, Expense, User, Summary
+│   ├── service/   ScheduleManager, TaskManager, FinanceManager, FileManager
+│   ├── ui/        MainPanel, pages, Theme, FormDialog, Pickers, TableCard
+│   └── util/      TimeUtil, InputHelper
+├── docs/          FIGMA_DESIGN.md, screenshots/
+├── scripts/       run.sh, run.bat
+└── .gitignore
+```
+
+The UI design is described in [docs/FIGMA_DESIGN.md](docs/FIGMA_DESIGN.md).
 
 ## Known Limitations
 
-The supplied project description does not list specific known
-limitations. Update this section after reviewing and testing the current
-implementation.
+- The app supports **one profile** at a time.
+- Records are stored in a plain text file (`burnout_data.txt`) that is not encrypted.
+- Deleting a profile removes all saved records and cannot be undone.
 
-## Future Improvements
+## Possible Next Steps
 
-Potential improvements should be added here based on the team's plans
-and the current state of the application.
+- Support more than one profile
+- Protect saved data (for example with a password)
 
-## Screenshots
+## Meet the Team
 
-Add screenshots of the application here when they are available. For
-example:
+We are the developers behind BurnOut.
 
-``` md
-![BurnOut application screenshot](path/to/screenshot.png)
-```
+<details open>
+<summary><b>James Marky G. Pagayunan</b></summary>
 
-------------------------------------------------------------------------
+- **Role:** _Add role_
+- **GitHub:** [@username](https://github.com/username)
+- **Contributions:** _Add what you worked on_
 
-*BurnOut --- helping working students keep school, work, tasks, and
-finances organized.*
+</details>
+
+<details open>
+<summary><b>Andres Louie Evangelio</b></summary>
+
+- **Role:** _Add role_
+- **GitHub:** [@username](https://github.com/username)
+- **Contributions:** _Add what you worked on_
+
+</details>
+
+<details open>
+<summary><b>Jose Angelo Baayer</b></summary>
+
+- **Role:** _Add role_
+- **GitHub:** [@username](https://github.com/username)
+- **Contributions:** _Add what you worked on_
+
+</details>
