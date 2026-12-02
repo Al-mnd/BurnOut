@@ -111,8 +111,6 @@ Click a feature to expand it.
 3. **Your work is saved automatically** after every action and when you close the window.
 4. **Start fresh:** open Profile and press **Delete My Profile**. This deletes `burnout_data.txt` for you.
 
-> Times are shown as AM/PM but saved in 24-hour form (`HH:MM`) in `burnout_data.txt`.
-
 ## OOP Concepts
 
 <details>
@@ -146,6 +144,7 @@ Click a feature to expand it.
 
 </details>
 ## Meet the Team
+</details>
 
 We are the developers behind BurnOut.
 
