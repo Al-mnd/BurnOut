@@ -112,7 +112,7 @@ Click a feature to expand it.
 4. **Start fresh:** open Profile and press **Delete My Profile**. This deletes `burnout_data.txt` for you.
 
 ## OOP Concepts
-
+## OOP Concepts
 <details>
 <summary><b>Abstraction</b></summary>
 
