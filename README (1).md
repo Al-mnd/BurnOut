@@ -104,63 +104,6 @@ Click a feature to expand it.
 
 </details>
 
-## Getting Started
-
-**You need:** Java JDK 8 or newer. Check with `java -version` and `javac -version`. No other libraries are needed.
-
-**1. Get the code**
-
-```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
-```
-
-**2. Run it**
-
-Open a terminal inside the `BurnOut` folder, then:
-
-| System | Command |
-|--------|---------|
-| Windows | Double-click `scripts\run.bat`, or type `scripts\run.bat` |
-| macOS / Linux | `sh scripts/run.sh` |
-
-The script compiles the code and opens the app.
-
-<details>
-<summary><b>Run it manually instead</b></summary>
-
-**macOS / Linux**
-
-```bash
-mkdir -p out
-javac -d out $(find src -name "*.java")
-java -cp out burnout.app.BurnOutApp
-```
-
-**Windows**
-
-```bat
-mkdir out
-dir /s /b src\*.java > sources.txt
-javac -d out @sources.txt
-java -cp out burnout.app.BurnOutApp
-```
-
-</details>
-
-<details>
-<summary><b>Console version</b></summary>
-
-BurnOut also has the original text-based version. After compiling as shown above, run:
-
-```bash
-java -cp out burnout.app.BurnOut
-```
-
-Both versions use the same data file (`burnout_data.txt`), so records created in one appear in the other. In the console version you can type times like `9:00 AM`, `2:30pm`, or `14:30`.
-
-</details>
-
 ## How to Use
 
 1. **First run:** the start page asks you to create your profile (name, program, school, workplace).
@@ -169,16 +112,6 @@ Both versions use the same data file (`burnout_data.txt`), so records created in
 4. **Start fresh:** open Profile and press **Delete My Profile**. This deletes `burnout_data.txt` for you.
 
 > Times are shown as AM/PM but saved in 24-hour form (`HH:MM`) in `burnout_data.txt`.
-
-## Technologies Used
-
-| Technology | Purpose |
-|------------|---------|
-| Java | Main programming language |
-| Java Swing | Graphical user interface |
-| Object-Oriented Programming | Organizes the system into classes and objects |
-| Text file handling | Saves and loads user records (`burnout_data.txt`) |
-| Git and GitHub | Version control and teamwork |
 
 ## OOP Concepts
 
@@ -212,35 +145,6 @@ Both versions use the same data file (`burnout_data.txt`), so records created in
 - Fields such as a schedule's title, date, and times are `private`, and are read and changed through getters and setters (for example `getTitle()` and `setTitle()`).
 
 </details>
-
-## Project Structure
-
-```
-BurnOut/
-├── src/burnout/
-│   ├── app/       BurnOutApp (GUI entry point), BurnOut (console entry point)
-│   ├── model/     Schedule, ClassSchedule, WorkSchedule, Task, Income, Expense, User, Summary
-│   ├── service/   ScheduleManager, TaskManager, FinanceManager, FileManager
-│   ├── ui/        MainPanel, pages, Theme, FormDialog, Pickers, TableCard
-│   └── util/      TimeUtil, InputHelper
-├── docs/          FIGMA_DESIGN.md, screenshots/
-├── scripts/       run.sh, run.bat
-└── .gitignore
-```
-
-The UI design is described in [docs/FIGMA_DESIGN.md](docs/FIGMA_DESIGN.md).
-
-## Known Limitations
-
-- The app supports **one profile** at a time.
-- Records are stored in a plain text file (`burnout_data.txt`) that is not encrypted.
-- Deleting a profile removes all saved records and cannot be undone.
-
-## Possible Next Steps
-
-- Support more than one profile
-- Protect saved data (for example with a password)
-
 ## Meet the Team
 
 We are the developers behind BurnOut.
@@ -248,8 +152,7 @@ We are the developers behind BurnOut.
 <details open>
 <summary><b>James Marky G. Pagayunan</b></summary>
 
-- **Role:** _Add role_
-- **GitHub:** [@username](https://github.com/username)
+- **GitHub:** [@Markynetic](https://github.com/username)
 - **Contributions:** _Add what you worked on_
 
 </details>
@@ -257,8 +160,7 @@ We are the developers behind BurnOut.
 <details open>
 <summary><b>Andres Louie Evangelio</b></summary>
 
-- **Role:** _Add role_
-- **GitHub:** [@username](https://github.com/username)
+- **GitHub:** [@Al-mnd](https://github.com/username)
 - **Contributions:** _Add what you worked on_
 
 </details>
@@ -266,8 +168,7 @@ We are the developers behind BurnOut.
 <details open>
 <summary><b>Jose Angelo Baayer</b></summary>
 
-- **Role:** _Add role_
-- **GitHub:** [@username](https://github.com/username)
+- **GitHub:** [@25-00495JoseAngeloBayer](https://github.com/username)
 - **Contributions:** _Add what you worked on_
 
 </details>
