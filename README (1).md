@@ -3,10 +3,6 @@
 > A Java-based system that helps working students manage their academic
 > schedules, work schedules, tasks, and finances in one place.
 
-[About](#about-the-project) · [Features](#features) ·
-[Technologies](#technologies-used) · [Getting Started](#getting-started)
-· [Project Details](#project-details)
-
 ------------------------------------------------------------------------
 
 ## About the Project
