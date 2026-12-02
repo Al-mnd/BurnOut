@@ -143,30 +143,30 @@ Click a feature to expand it.
 - Fields such as a schedule's title, date, and times are `private`, and are read and changed through getters and setters (for example `getTitle()` and `setTitle()`).
 
 </details>
-## OOP Concepts
+## Meet the Team
 
 We are the developers behind BurnOut.
 
-<details open>
-<summary><b>James Marky G. Pagayunan</b></summary>
+\<details open> \<summary>\<strong>James Marky G. Pagayunan\</strong>\</summary>
 
-- **GitHub:** [@Markynetic](https://github.com/username)
-- **Contributions:** _Add what you worked on_
+- **GitHub:** [@Markynetic](https://github.com/Markynetic)
+- **Contributions:** Add what you worked on.
 
-</details>
+\</details>
 
-<details open>
-<summary><b>Andres Louie Evangelio</b></summary>
+\<details>
+\<summary>\<strong>Andres Louie Evangelio\</strong>\</summary>
 
-- **GitHub:** [@Al-mnd](https://github.com/username)
-- **Contributions:** _Add what you worked on_
+- **GitHub:** [@Al-mnd](https://github.com/Al-mnd)
+- **Contributions:** Add what you worked on.
 
-</details>
+\</details>
 
-<details open>
-<summary><b>Jose Angelo Baayer</b></summary>
+\<details>
+\<summary>\<strong>Jose Angelo Baayer\</strong>\</summary>
 
-- **GitHub:** [@25-00495JoseAngeloBayer](https://github.com/username)
-- **Contributions:** _Add what you worked on_
+- **GitHub:** [@25-00495JoseAngeloBayer](https://github.com/25-00495JoseAngeloBayer)
+- **Contributions:** Add what you worked on.
 
-</details>
+\</details>
+
