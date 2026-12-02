@@ -144,7 +144,6 @@ Click a feature to expand it.
 
 </details>
 ## Meet the Team
-</details>
 
 We are the developers behind BurnOut.
 
