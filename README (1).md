@@ -15,13 +15,7 @@
 
 - [About](#about)
 - [Features](#features)
-- [Getting Started](#getting-started)
-- [How to Use](#how-to-use)
-- [Technologies Used](#technologies-used)
 - [OOP Concepts](#oop-concepts)
-- [Project Structure](#project-structure)
-- [Known Limitations](#known-limitations)
-- [Possible Next Steps](#possible-next-steps)
 - [Meet the Team](#meet-the-team)
 
 ## About
@@ -143,36 +137,31 @@ Click a feature to expand it.
 - Fields such as a schedule's title, date, and times are `private`, and are read and changed through getters and setters (for example `getTitle()` and `setTitle()`).
 
 </details>
+
 ## Meet the Team
 
-We are the developers behind BurnOut.
-
-<details>
-<summary><b>James Marky G. Pagayunan</b></summary>
-
-- **GitHub:** [@Markynetic](https://github.com/Markynetic)
-- **Contributions:** Add what you worked on.
-
-</details>
-
-<details>
-<summary><b>Andres Louie Evangelio</b></summary>
-
-- **GitHub:** [@Al-mnd](https://github.com/Al-mnd)
-- **Contributions:** Add what you worked on.
-
-</details>
-
-<details>
-<summary><b>Jose Angelo Baayer</b></summary>
-
-- **GitHub:** [@25-00495JoseAngeloBayer](https://github.com/25-00495JoseAngeloBayer)
-- **Contributions:** Add what you worked on.
-
-</details>
-
-- **GitHub:** [@25-00495JoseAngeloBayer](https://github.com/25-00495JoseAngeloBayer)
-- **Contributions:** Add what you worked on.
-
-\</details>
-
+<table align="center">
+  <tr>
+    <td align="center" width="220">
+      <a href="https://github.com/Markynetic">
+        <img src="https://github.com/Markynetic.png?size=120" width="100" alt="Markynetic"><br>
+        <b>James Marky G. Pagayunan</b>
+      </a><br>
+      <sub>@Markynetic</sub>
+    </td>
+    <td align="center" width="220">
+      <a href="https://github.com/Al-mnd">
+        <img src="https://github.com/Al-mnd.png?size=120" width="100" alt="Al-mnd"><br>
+        <b>Andres Louie Evangelio</b>
+      </a><br>
+      <sub>@Al-mnd</sub>
+    </td>
+    <td align="center" width="220">
+      <a href="https://github.com/25-00495JoseAngeloBayer">
+        <img src="https://github.com/25-00495JoseAngeloBayer.png?size=120" width="100" alt="25-00495JoseAngeloBayer"><br>
+        <b>Jose Angelo Baayer</b>
+      </a><br>
+      <sub>@25-00495JoseAngeloBayer</sub>
+    </td>
+  </tr>
+</table>
