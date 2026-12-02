@@ -147,23 +147,29 @@ Click a feature to expand it.
 
 We are the developers behind BurnOut.
 
-\<details open> \<summary>\<strong>James Marky G. Pagayunan\</strong>\</summary>
+<details>
+<summary><strong>James Marky G. Pagayunan</strong></summary>
 
 - **GitHub:** [@Markynetic](https://github.com/Markynetic)
-- **Contributions:** Add what you worked on.
+- **Contributions:** Add your contributions here.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<strong>Andres Louie Evangelio\</strong>\</summary>
+<details>
+<summary><strong>Andres Louie Evangelio</strong></summary>
 
 - **GitHub:** [@Al-mnd](https://github.com/Al-mnd)
-- **Contributions:** Add what you worked on.
+- **Contributions:** Add your contributions here.
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<strong>Jose Angelo Baayer\</strong>\</summary>
+<details>
+<summary><strong>Jose Angelo Baayer</strong></summary>
+
+- **GitHub:** [@25-00495JoseAngeloBayer](https://github.com/25-00495JoseAngeloBayer)
+- **Contributions:** Add your contributions here.
+
+</details>
 
 - **GitHub:** [@25-00495JoseAngeloBayer](https://github.com/25-00495JoseAngeloBayer)
 - **Contributions:** Add what you worked on.
