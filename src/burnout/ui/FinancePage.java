@@ -70,7 +70,7 @@ public class FinancePage extends Page {
         expenseTable.getColumnModel().getColumn(2).setMinWidth(110);
         expenseTable.getColumnModel().getColumn(2).setCellRenderer(
                 new Theme.TextRenderer(javax.swing.SwingConstants.LEFT, Theme.MUTED, false));
-        expenseTable.getColumnModel().getColumn(3).setCellRenderer(new Theme.MoneyRenderer(Theme.RED));
+        expenseTable.getColumnModel().getColumn(3).setCellRenderer(new Theme.MoneyRenderer(Theme.AMBER));
         expenseCard = new TableCard("Expenses", expenseTable);
         expenseCard.addFooterRight(deleteExpenseButton);
 
@@ -191,7 +191,7 @@ public class FinancePage extends Page {
 
         double balance = finance.calculateBalance();
         incomeStat.setValue(FinanceManager.money(finance.getTotalIncome(ALL_START, ALL_END)), Theme.GREEN);
-        expenseStat.setValue(FinanceManager.money(finance.getTotalExpenses(ALL_START, ALL_END)), Theme.RED);
+        expenseStat.setValue(FinanceManager.money(finance.getTotalExpenses(ALL_START, ALL_END)), Theme.AMBER);
         balanceStat.setValue(FinanceManager.money(balance), balance < 0 ? Theme.RED : Theme.TEXT);
         updateButtons();
     }
