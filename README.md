@@ -1,13 +1,51 @@
+<div align="center">
+
 # BurnOut
 
-<p align="center">
-  <b>A Java-Based Working Student Management System</b><br>
-  <i>Organize your school and work schedules, manage tasks, and keep track of your finances in one application.</i>
+### A Java-Based Working Student Management System
+
+<p><em>Organize your school and work schedules, manage tasks, and keep track of your finances in one application.</em></p>
+
+<p>
+  <img src="https://img.shields.io/badge/Language-Java-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/Concept-OOP-blue?style=for-the-badge" alt="Object-Oriented Programming">
+  <img src="https://img.shields.io/badge/Storage-Text%20Files-success?style=for-the-badge" alt="Text File Storage">
+  <img src="https://img.shields.io/badge/Platform-Desktop-lightgrey?style=for-the-badge" alt="Desktop Application">
 </p>
+
+</div>
 
 ---
 
-## About the Project
+## 📑 Table of Contents
+
+<details open>
+<summary><strong>Explore the README</strong></summary>
+
+- [About the Project](#-about-the-project)
+  - [Project Objectives](#project-objectives)
+- [Key Features](#-key-features)
+- [Target Users](#-target-users)
+- [Object-Oriented Programming Principles](#-object-oriented-programming-principles)
+  - [Other Java Concepts Applied](#other-java-concepts-applied)
+- [Project Structure](#-project-structure)
+  - [Main Classes](#main-classes)
+- [Technologies Used](#-technologies-used)
+- [How to Run the Program](#-how-to-run-the-program)
+  - [Prerequisites](#prerequisites)
+  - [Running the Application](#running-the-application)
+- [System Workflow](#-system-workflow)
+- [Project Limitations](#-project-limitations)
+- [Future Improvements](#-future-improvements)
+- [Team Members and Contributions](#-team-members-and-contributions)
+- [Acknowledgment](#-acknowledgment)
+- [GitHub Repository](#-github-repository)
+
+</details>
+
+---
+
+## 📌 About the Project
 
 **BurnOut** is a Java-based management system designed to help working students organize their academic responsibilities, work schedules, tasks, deadlines, and finances in one application.
 
@@ -17,7 +55,7 @@ BurnOut addresses these challenges by providing tools for managing class and wor
 
 The project is developed using Java and Object-Oriented Programming (OOP) principles. It is intended as a single-user, locally stored application.
 
-### Project Objectives
+### 🎯 Project Objectives
 
 The main objective of BurnOut is to develop a Java-based application that helps working students organize their schedules, manage their tasks, track their income and expenses, and monitor their overall workload and finances.
 
@@ -36,7 +74,7 @@ Specifically, the project aims to:
 
 ---
 
-## Key Features
+## ✨ Key Features
 
 BurnOut is designed around the following main features:
 
@@ -55,7 +93,7 @@ BurnOut is designed around the following main features:
 
 ---
 
-## Target Users
+## 🎯 Target Users
 
 BurnOut is intended for people who need to manage academic or work responsibilities alongside other commitments.
 
@@ -66,7 +104,7 @@ BurnOut is intended for people who need to manage academic or work responsibilit
 
 ---
 
-## Object-Oriented Programming Principles
+## 🧩 Object-Oriented Programming Principles
 
 BurnOut applies the fundamental principles of Object-Oriented Programming to organize its classes, represent system records, and manage its operations.
 
@@ -77,7 +115,7 @@ BurnOut applies the fundamental principles of Object-Oriented Programming to org
 | **Polymorphism** | Allows different schedule types to use common methods from the `Schedule` class while providing their own implementations when necessary. |
 | **Abstraction** | Places common details and operations in appropriate classes so the system can handle more complex operations through simpler methods. |
 
-### Other Java Concepts Applied
+### ☕ Other Java Concepts Applied
 
 Aside from the four fundamental OOP principles, BurnOut also demonstrates other Java programming concepts.
 
@@ -91,7 +129,7 @@ Aside from the four fundamental OOP principles, BurnOut also demonstrates other 
 
 ---
 
-## Project Structure
+## 🗂️ Project Structure
 
 The following is a suggested general organization based on the classes and responsibilities described in the BurnOut project proposal. The actual folders and filenames may differ depending on the team's implementation.
 
@@ -115,7 +153,7 @@ BurnOut/
 └── README.md
 ```
 
-### Main Classes
+### 📦 Main Classes
 
 The following classes are identified in the project proposal. `ClassSchedule` and `WorkSchedule` are included as proposed subclasses of `Schedule`.
 
@@ -133,7 +171,7 @@ The project proposal notes that the classes may be changed as development contin
 
 ---
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 | Technology | Purpose |
 | --- | --- |
@@ -146,9 +184,9 @@ The project proposal notes that the classes may be changed as development contin
 
 ---
 
-## How to Run the Program
+## 🚀 How to Run the Program
 
-### Prerequisites
+### 📋 Prerequisites
 
 Before running BurnOut, make sure you have:
 
@@ -157,7 +195,7 @@ Before running BurnOut, make sure you have:
 - The BurnOut project folder, including its Java source files.
 - Access to the project's required local data files, if they have already been created.
 
-### Running the Application
+### ▶️ Running the Application
 
 1. Clone or download the BurnOut repository.
 2. Open the project folder in Visual Studio Code or another Java IDE.
@@ -169,7 +207,7 @@ Before running BurnOut, make sure you have:
 
 ---
 
-## System Workflow
+## 🔄 System Workflow
 
 The general operation of BurnOut follows this process:
 
@@ -191,7 +229,7 @@ The general operation of BurnOut follows this process:
 
 ---
 
-## Project Limitations
+## ⚠️ Project Limitations
 
 Based on the BurnOut project proposal, the system has the following limitations:
 
@@ -203,7 +241,7 @@ Based on the BurnOut project proposal, the system has the following limitations:
 
 ---
 
-## Future Improvements
+## 🌱 Future Improvements
 
 The following enhancements may be considered for future versions of BurnOut:
 
@@ -218,7 +256,7 @@ The following enhancements may be considered for future versions of BurnOut:
 
 ---
 
-## Team Members and Contributions
+## 👥 Team Members and Contributions
 
 The following contributions are based on the team's project proposal.
 
@@ -230,10 +268,10 @@ The following contributions are based on the team's project proposal.
 
 ---
 
-## Acknowledgment
+## 🙏 Acknowledgment
 
-We sincerely appreciate our instructor for the valuable guidance, encouragement, and suggestions throughout the development of BurnOut.
+We would like to thank our instructor for the guidance, support, and advice provided throughout the development of BurnOut.
 
-We are also grateful to Batangas State University for providing us with the opportunity to apply our knowledge and skills in Java programming and Object-Oriented Programming by creating a system that aims to help working students manage their responsibilities.
+We also thank Batangas State University for giving us the opportunity to apply our knowledge of Java programming and Object-Oriented Programming in developing a system that addresses the needs of working students.
 
-Finally, we would like to acknowledge every member of the BurnOut team for their time, effort, and dedication to the planning, development, testing, documentation, and presentation of this project.
+Lastly, we would like to express our gratitude to all BurnOut team members for their contributions to the planning, programming, testing, documentation, and presentation of the project.
